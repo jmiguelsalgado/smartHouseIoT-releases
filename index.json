@@ -27,6 +27,15 @@
       "sha256": "2bc0baffac369a4439f8d6d38b1e4661ad3c058e75c4628bd726906d993f8ad3",
       "notes": "Outside sensor: a second BMP280/BME280 at I2C 0x77 (outsideTemperature, outsidePressure, outsideHumidity); I2C bus at 100 kHz; boot bus scan",
       "releasedAt": "2026-12-01 20:23:01"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.3.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.3.0/smartGH-2.3.0.bin",
+      "size": 1249280,
+      "sha256": "7a320f93d78324feb57db8e67b0bd6d9d3eadbef74f1f0a8e16dd86b7fbc5cea",
+      "notes": "Reports its Wi-Fi signal and its own power readings (supply voltage; fan, light, air intake and board currents)",
+      "releasedAt": "2026-12-02 21:21:41"
     }
   ]
 }
