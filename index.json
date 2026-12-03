@@ -9,6 +9,15 @@
       "sha256": "f189302d9f5a78e1718bce8abb4d5f667ef28abff04c52dcd0d42b550544c26a",
       "notes": "Set-up network and captive portal; no Wi-Fi credentials in the image",
       "releasedAt": "2026-11-18 20:28:57"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.1.1",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.1.1/smartGH-2.1.1.bin",
+      "size": 1183744,
+      "sha256": "4c2d78a00fad057b50eb97db3318b5704c6f053882b042954d7f74adc6aa8fd7",
+      "notes": "Modbus pins fixed for the board; rounded readings",
+      "releasedAt": "2026-11-19 19:11:11"
     }
   ]
 }
