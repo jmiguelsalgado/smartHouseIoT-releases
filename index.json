@@ -18,6 +18,15 @@
       "sha256": "4c2d78a00fad057b50eb97db3318b5704c6f053882b042954d7f74adc6aa8fd7",
       "notes": "Modbus pins fixed for the board; rounded readings",
       "releasedAt": "2026-11-19 19:11:11"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.2.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.2.0/smartGH-2.2.0.bin",
+      "size": 1249280,
+      "sha256": "2bc0baffac369a4439f8d6d38b1e4661ad3c058e75c4628bd726906d993f8ad3",
+      "notes": "Outside sensor: a second BMP280/BME280 at I2C 0x77 (outsideTemperature, outsidePressure, outsideHumidity); I2C bus at 100 kHz; boot bus scan",
+      "releasedAt": "2026-12-01 20:23:01"
     }
   ]
 }
