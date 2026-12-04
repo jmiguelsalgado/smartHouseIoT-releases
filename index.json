@@ -36,6 +36,15 @@
       "sha256": "7a320f93d78324feb57db8e67b0bd6d9d3eadbef74f1f0a8e16dd86b7fbc5cea",
       "notes": "Reports its Wi-Fi signal and its own power readings (supply voltage; fan, light, air intake and board currents)",
       "releasedAt": "2026-12-02 21:21:41"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.4.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.4.0/smartGH-2.4.0.bin",
+      "size": 1249280,
+      "sha256": "e16d58d8f74e42a05a1e658ad2854877c25b4861d683be44ec6c87e008090ba6",
+      "notes": "Board current readable after the R37 150k rework (6 dB, averaged over 0.6 s); current monitors averaged over 0.6 s",
+      "releasedAt": "2026-12-03 18:08:37"
     }
   ]
 }
