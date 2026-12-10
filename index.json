@@ -45,6 +45,15 @@
       "sha256": "e16d58d8f74e42a05a1e658ad2854877c25b4861d683be44ec6c87e008090ba6",
       "notes": "Board current readable after the R37 150k rework (6 dB, averaged over 0.6 s); current monitors averaged over 0.6 s",
       "releasedAt": "2026-12-03 18:08:37"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.5.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.5.0/smartGH-2.5.0.bin",
+      "size": 1249280,
+      "sha256": "8c2837a9235bdcdddc22d7b0bb5701b57aa0ff2d3fb0651ded25ce3ac35249bb",
+      "notes": "Wi-Fi signal sent every minute with the power readings, so the app shows it even when no sensor answers",
+      "releasedAt": "2026-12-09 18:08:56"
     }
   ]
 }
