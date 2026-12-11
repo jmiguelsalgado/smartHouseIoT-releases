@@ -54,6 +54,15 @@
       "sha256": "8c2837a9235bdcdddc22d7b0bb5701b57aa0ff2d3fb0651ded25ce3ac35249bb",
       "notes": "Wi-Fi signal sent every minute with the power readings, so the app shows it even when no sensor answers",
       "releasedAt": "2026-12-09 18:08:56"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.6.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.6.0/smartGH-2.6.0.bin",
+      "size": 1249280,
+      "sha256": "168da5c98a94cf3986ac6f5f7cbe444797f9f575cd890e556b9e1013ac9bc2d7",
+      "notes": "Automatic air intake opens only when it's cooler outside by a set difference (default 5 \u00b0C)",
+      "releasedAt": "2026-12-10 20:14:41"
     }
   ]
 }
