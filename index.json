@@ -63,6 +63,15 @@
       "sha256": "168da5c98a94cf3986ac6f5f7cbe444797f9f575cd890e556b9e1013ac9bc2d7",
       "notes": "Automatic air intake opens only when it's cooler outside by a set difference (default 5 \u00b0C)",
       "releasedAt": "2026-12-10 20:14:41"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.7.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.7.0/smartGH-2.7.0.bin",
+      "size": 1249280,
+      "sha256": "5a7012231d23a272b119615b53452783ade9602dd6cb010596a4df5bee8951c1",
+      "notes": "Notifies when the fan or air intake switches automatically, or the air intake is kept closed because it isn't cooler outside",
+      "releasedAt": "2026-12-10 20:30:47"
     }
   ]
 }
