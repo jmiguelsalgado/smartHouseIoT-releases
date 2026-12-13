@@ -81,6 +81,15 @@
       "sha256": "a7a0a0b624bdf2de859ffad3d9af84f883a5e00b503f63d559e23c245a7f9899",
       "notes": "Sensors are set up again after a restart or a frozen reading, so the outside readings no longer stay frozen",
       "releasedAt": "2026-12-13 17:27:01"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.8.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.8.0/smartGH-2.8.0.bin",
+      "size": 1249280,
+      "sha256": "de239e5781dc46a972f58fd86e7631b00c20802e5bd265065028df4655933b3d",
+      "notes": "Sensor diagnostics page; readings from a sensor that never measured are no longer reported",
+      "releasedAt": "2026-12-13 17:57:08"
     }
   ]
 }
