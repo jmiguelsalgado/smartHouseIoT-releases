@@ -72,6 +72,15 @@
       "sha256": "5a7012231d23a272b119615b53452783ade9602dd6cb010596a4df5bee8951c1",
       "notes": "Notifies when the fan or air intake switches automatically, or the air intake is kept closed because it isn't cooler outside",
       "releasedAt": "2026-12-10 20:30:47"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.7.1",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.7.1/smartGH-2.7.1.bin",
+      "size": 1249280,
+      "sha256": "a7a0a0b624bdf2de859ffad3d9af84f883a5e00b503f63d559e23c245a7f9899",
+      "notes": "Sensors are set up again after a restart or a frozen reading, so the outside readings no longer stay frozen",
+      "releasedAt": "2026-12-13 17:27:01"
     }
   ]
 }
