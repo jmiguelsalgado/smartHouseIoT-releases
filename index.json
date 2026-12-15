@@ -90,6 +90,15 @@
       "sha256": "de239e5781dc46a972f58fd86e7631b00c20802e5bd265065028df4655933b3d",
       "notes": "Sensor diagnostics page; readings from a sensor that never measured are no longer reported",
       "releasedAt": "2026-12-13 17:57:08"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.9.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.9.0/smartGH-2.9.0.bin",
+      "size": 1249280,
+      "sha256": "fa985aa3c0f6f0f0f2d5604ac21455ed51a373cafbe244dab8df4efee6d8671e",
+      "notes": "Automatic fan and air intake settings are saved on the board and survive reboots and updates",
+      "releasedAt": "2026-12-15 17:43:46"
     }
   ]
 }
