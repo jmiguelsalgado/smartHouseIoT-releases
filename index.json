@@ -99,6 +99,15 @@
       "sha256": "fa985aa3c0f6f0f0f2d5604ac21455ed51a373cafbe244dab8df4efee6d8671e",
       "notes": "Automatic fan and air intake settings are saved on the board and survive reboots and updates",
       "releasedAt": "2026-12-15 17:43:46"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.10.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.10.0/smartGH-2.10.0.bin",
+      "size": 1249280,
+      "sha256": "4cdc7442e61ad7402126c9bb62042ae4722973c5eb1ad0cc60764d6b773940da",
+      "notes": "Configurable switch-off gap for the automatic fan and air intake (default 3 C)",
+      "releasedAt": "2026-12-16 17:29:11"
     }
   ]
 }
