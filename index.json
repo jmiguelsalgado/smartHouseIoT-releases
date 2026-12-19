@@ -135,6 +135,15 @@
       "sha256": "d62a74d0ece841b9805448394289f94714b7ed466a1e9768ec12f1b241efea02",
       "notes": "Board sensor diagnostics: the onboard HDC2022 reports failures by step and gets the frozen-reading check",
       "releasedAt": "2026-12-18 20:04:16"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.14.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.14.0/smartGH-2.14.0.bin",
+      "size": 1249280,
+      "sha256": "daf230f1dd0674babfd0d37842322db4299c6ba3ae89d2061667d91d9ef3a986",
+      "notes": "Home Assistant connection can be set from the PWA (encrypted with the set-up code, local brokers only); set-up page shows a saved password",
+      "releasedAt": "2026-12-19 10:39:20"
     }
   ]
 }
