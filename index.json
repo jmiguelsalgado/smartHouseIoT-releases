@@ -117,6 +117,15 @@
       "sha256": "cccd6fa9498d4c533bff68aa81d18f534fed03d6898d7bc8bd14b8ee23a23f1b",
       "notes": "Home Assistant MQTT discovery; thresholds settable on their own",
       "releasedAt": "2026-12-18 18:05:02"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.12.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.12.0/smartGH-2.12.0.bin",
+      "size": 1249280,
+      "sha256": "8e4294b4b8c3fea042ae240eacf102d70e850c34a627dfec1d15e7d4d43143e3",
+      "notes": "Optional second MQTT broker for Home Assistant; free memory in diag",
+      "releasedAt": "2026-12-18 19:04:10"
     }
   ]
 }
