@@ -153,6 +153,15 @@
       "sha256": "fbed1b0c8b7c3d1f9e4e7a1fc5ab409b8638a59409e446ce4a10566a006f6a8c",
       "notes": "Per-board broker logins: the board logs in with a password derived from its set-up code once approved on the PWA's Boards page",
       "releasedAt": "2026-12-19 11:40:58"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.16.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.16.0/smartGH-2.16.0.bin",
+      "size": 1249280,
+      "sha256": "82d1df32097ddc4dc1fe535a208b1dd30682c28ebf415ec97c323e43bee3b0e5",
+      "notes": "Set-up page says Connect isn't needed when the board is already online; server can require broker logins",
+      "releasedAt": "2026-12-19 13:12:52"
     }
   ]
 }
