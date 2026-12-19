@@ -126,6 +126,15 @@
       "sha256": "8e4294b4b8c3fea042ae240eacf102d70e850c34a627dfec1d15e7d4d43143e3",
       "notes": "Optional second MQTT broker for Home Assistant; free memory in diag",
       "releasedAt": "2026-12-18 19:04:10"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.13.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.13.0/smartGH-2.13.0.bin",
+      "size": 1249280,
+      "sha256": "d62a74d0ece841b9805448394289f94714b7ed466a1e9768ec12f1b241efea02",
+      "notes": "Board sensor diagnostics: the onboard HDC2022 reports failures by step and gets the frozen-reading check",
+      "releasedAt": "2026-12-18 20:04:16"
     }
   ]
 }
