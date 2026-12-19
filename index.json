@@ -108,6 +108,15 @@
       "sha256": "4cdc7442e61ad7402126c9bb62042ae4722973c5eb1ad0cc60764d6b773940da",
       "notes": "Configurable switch-off gap for the automatic fan and air intake (default 3 C)",
       "releasedAt": "2026-12-16 17:29:11"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.11.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.11.0/smartGH-2.11.0.bin",
+      "size": 1249280,
+      "sha256": "cccd6fa9498d4c533bff68aa81d18f534fed03d6898d7bc8bd14b8ee23a23f1b",
+      "notes": "Home Assistant MQTT discovery; thresholds settable on their own",
+      "releasedAt": "2026-12-18 18:05:02"
     }
   ]
 }
