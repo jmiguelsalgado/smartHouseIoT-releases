@@ -144,6 +144,15 @@
       "sha256": "daf230f1dd0674babfd0d37842322db4299c6ba3ae89d2061667d91d9ef3a986",
       "notes": "Home Assistant connection can be set from the PWA (encrypted with the set-up code, local brokers only); set-up page shows a saved password",
       "releasedAt": "2026-12-19 10:39:20"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.15.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.15.0/smartGH-2.15.0.bin",
+      "size": 1249280,
+      "sha256": "fbed1b0c8b7c3d1f9e4e7a1fc5ab409b8638a59409e446ce4a10566a006f6a8c",
+      "notes": "Per-board broker logins: the board logs in with a password derived from its set-up code once approved on the PWA's Boards page",
+      "releasedAt": "2026-12-19 11:40:58"
     }
   ]
 }
