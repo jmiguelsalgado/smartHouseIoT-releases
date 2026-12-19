@@ -162,6 +162,15 @@
       "sha256": "82d1df32097ddc4dc1fe535a208b1dd30682c28ebf415ec97c323e43bee3b0e5",
       "notes": "Set-up page says Connect isn't needed when the board is already online; server can require broker logins",
       "releasedAt": "2026-12-19 13:12:52"
+    },
+    {
+      "nodeType": "001",
+      "version": "2.17.0",
+      "url": "https://github.com/jmiguelsalgado/smartHouseIoT-releases/releases/download/smartGH-v2.17.0/smartGH-2.17.0.bin",
+      "size": 1249280,
+      "sha256": "f08f501fee39688b60a40eb1ced5dee68f4bdf3181f3950fa67aa00f13eea024",
+      "notes": "Encrypted connection to the server's broker (TLS), with a trial that falls back if it doesn't work; set-up page can forget the server certificate",
+      "releasedAt": "2026-12-19 14:44:25"
     }
   ]
 }
